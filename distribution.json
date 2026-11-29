@@ -7,7 +7,7 @@
                         "name":  "청켓몬 서버 (Minecraft 1.21.1)",
                         "description":  "Cobblemon 1.8.4 · Fabric 0.20.1",
                         "icon":  null,
-                        "version":  "2026.1129.1011",
+                        "version":  "2026.1129.1150",
                         "address":  "xn--z52b724awwb.xn--hu5b25b77nvwc.xn--3e0b707e",
                         "minecraftVersion":  "1.21.1",
                         "mainServer":  true,
@@ -30,7 +30,7 @@
                                                                    "artifact":  {
                                                                                     "size":  2922,
                                                                                     "url":  "https://raw.githubusercontent.com/Cheungyaa/changhyun-distro/main/repo/versions/1.21.1-fabric-0.20.1/1.21.1-fabric-0.20.1.json",
-                                                                                    "MD5":  "6c6330e7171b4e17fa16a043877fc5ef"
+                                                                                    "MD5":  "445ae50801b0683774f1baa6bc254812"
                                                                                 }
                                                                },
                                                                {
@@ -476,13 +476,13 @@
                                                          }
                                         },
                                         {
-                                            "id":  "chungketmon.mods:chungketmon-core-1.0.0:6d223065@jar",
+                                            "id":  "chungketmon.mods:chungketmon-core-1.0.0:39d0e4ce@jar",
                                             "name":  "chungketmon-core-1.0.0.jar",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  93429590,
-                                                             "MD5":  "6d22306575293ac9f15fe5ea6117729d",
-                                                             "url":  "https://raw.githubusercontent.com/Cheungyaa/changhyun-distro/main/servers/chungketmon-1.21.1/mods/chungketmon-core-1.0.0-6d223065.jar"
+                                                             "size":  93450602,
+                                                             "MD5":  "39d0e4ce7bb85cc32c13e87fe8ac2fc7",
+                                                             "url":  "https://raw.githubusercontent.com/Cheungyaa/changhyun-distro/main/servers/chungketmon-1.21.1/mods/chungketmon-core-1.0.0-39d0e4ce.jar"
                                                          }
                                         },
                                         {
