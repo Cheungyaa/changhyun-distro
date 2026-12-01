@@ -7,7 +7,7 @@
                         "name":  "청켓몬 서버 (Minecraft 1.21.1)",
                         "description":  "Cobblemon 1.8.4 · Fabric 0.20.1",
                         "icon":  null,
-                        "version":  "2026.1201.1313",
+                        "version":  "2026.1201.1449",
                         "address":  "xn--z52b724awwb.xn--hu5b25b77nvwc.xn--3e0b707e",
                         "minecraftVersion":  "1.21.1",
                         "mainServer":  true,
@@ -516,13 +516,13 @@
                                                          }
                                         },
                                         {
-                                            "id":  "chungketmon.mods:chungketmon-core-1.0.0:ecb4544f@jar",
+                                            "id":  "chungketmon.mods:chungketmon-core-1.0.0:7ad0b2a4@jar",
                                             "name":  "chungketmon-core-1.0.0.jar",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  98043140,
-                                                             "MD5":  "ecb4544fe93b28b4fd7811c0c567d083",
-                                                             "url":  "https://raw.githubusercontent.com/Cheungyaa/changhyun-distro/main/servers/chungketmon-1.21.1/mods/chungketmon-core-1.0.0-ecb4544f.jar"
+                                                             "size":  98065448,
+                                                             "MD5":  "7ad0b2a487ecc66580e7e36e79144ce3",
+                                                             "url":  "https://raw.githubusercontent.com/Cheungyaa/changhyun-distro/main/servers/chungketmon-1.21.1/mods/chungketmon-core-1.0.0-7ad0b2a4.jar"
                                                          }
                                         },
                                         {
