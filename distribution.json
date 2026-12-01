@@ -7,7 +7,7 @@
                         "name":  "청켓몬 서버 (Minecraft 1.21.1)",
                         "description":  "Cobblemon 1.8.4 · Fabric 0.20.1",
                         "icon":  null,
-                        "version":  "2026.1201.1106",
+                        "version":  "2026.1201.1109",
                         "address":  "xn--z52b724awwb.xn--hu5b25b77nvwc.xn--3e0b707e",
                         "minecraftVersion":  "1.21.1",
                         "mainServer":  true,
@@ -136,6 +136,16 @@
                                                          }
                                         },
                                         {
+                                            "id":  "chungketmon.mods:asymmetricbattles-fabric-1.5.1+1.21.1:f4fe9912@jar",
+                                            "name":  "asymmetricbattles-fabric-1.5.1+1.21.1.jar",
+                                            "type":  "FabricMod",
+                                            "artifact":  {
+                                                             "size":  1366603,
+                                                             "MD5":  "f4fe9912c03fd100dae5d83600ded428",
+                                                             "url":  "https://cdn.modrinth.com/data/sI88vVWl/versions/nZsCTzA4/asymmetricbattles-fabric-1.5.1%2B1.21.1.jar"
+                                                         }
+                                        },
+                                        {
                                             "id":  "chungketmon.mods:athena-fabric-1.21.1-4.0.6:a549af3b@jar",
                                             "name":  "athena-fabric-1.21.1-4.0.6.jar",
                                             "type":  "FabricMod",
@@ -196,6 +206,26 @@
                                                          }
                                         },
                                         {
+                                            "id":  "chungketmon.mods:cobblemonraiddens-fabric-0.14.4+1.21.1:00e5ab38@jar",
+                                            "name":  "cobblemonraiddens-fabric-0.14.4+1.21.1.jar",
+                                            "type":  "FabricMod",
+                                            "artifact":  {
+                                                             "size":  2951905,
+                                                             "MD5":  "00e5ab3833a3a567e0169b2a121c83c4",
+                                                             "url":  "https://cdn.modrinth.com/data/GebWh45l/versions/TdVMQdhR/cobblemonraiddens-fabric-0.14.4%2B1.21.1.jar"
+                                                         }
+                                        },
+                                        {
+                                            "id":  "chungketmon.mods:Cobbreeding-fabric-2.4.1:300d60af@jar",
+                                            "name":  "Cobbreeding-fabric-2.4.1.jar",
+                                            "type":  "FabricMod",
+                                            "artifact":  {
+                                                             "size":  477771,
+                                                             "MD5":  "300d60afe47c6e63d25bf2fc1a2ef045",
+                                                             "url":  "https://cdn.modrinth.com/data/ItmVb4zY/versions/QEX1BKMf/Cobbreeding-fabric-2.4.1.jar"
+                                                         }
+                                        },
+                                        {
                                             "id":  "chungketmon.mods:entityculling-fabric-1.12.1-mc1.21.1:53331705@jar",
                                             "name":  "entityculling-fabric-1.12.1-mc1.21.1.jar",
                                             "type":  "FabricMod",
@@ -243,6 +273,16 @@
                                                              "size":  633065,
                                                              "MD5":  "eba1a7f9d9976e983a2b9eb5e915e087",
                                                              "url":  "https://cdn.modrinth.com/data/ohNO6lps/versions/N5qzq0XV/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar"
+                                                         }
+                                        },
+                                        {
+                                            "id":  "chungketmon.mods:geckolib-fabric-1.21.1-4.9.5:62ae8801@jar",
+                                            "name":  "geckolib-fabric-1.21.1-4.9.5.jar",
+                                            "type":  "FabricMod",
+                                            "artifact":  {
+                                                             "size":  668999,
+                                                             "MD5":  "62ae8801779b87dea73d3933d08d5edf",
+                                                             "url":  "https://cdn.modrinth.com/data/8BmcQJ2H/versions/ET6x3zyz/geckolib-fabric-1.21.1-4.9.5.jar"
                                                          }
                                         },
                                         {
