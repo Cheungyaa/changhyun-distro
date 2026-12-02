@@ -47,7 +47,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","fabric","cobblemon:gyaradosjump","cobblemon:regionbiasforms","file/dCIM 1.0.4.zip","classic_icons"]
+resourcePacks:["vanilla","fabric","cobblemon:gyaradosjump","cobblemon:regionbiasforms","file/E19 Cobblemon Minimap Icons.zip","classic_icons"]
 incompatibleResourcePacks:["modernfix","xaerolib","xaerominimap","xaeroworldmap"]
 lang:ko_kr
 chatVisibility:0
